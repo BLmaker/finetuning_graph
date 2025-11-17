@@ -1,0 +1,11 @@
+# 모든 파일 무시
+*
+
+# 단, ipynb는 제외
+!*.ipynb
+
+# Gitignore 파일 자체 제외 (필요)
+!.gitignore
+
+# 만약 README.md 업로드하고 싶으면
+!README.md
